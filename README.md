@@ -1,10 +1,11 @@
-
+<img width="640" height="480" alt="sales_movement_pie_chart" src="https://github.com/user-attachments/assets/6b8ebacd-d486-47df-9087-01267de403b6" />
+<img width="640" height="480" alt="model_accuracy_comparison" src="https://github.com/user-attachments/assets/b8369ef8-015b-4958-b21a-f7986412710c" />
 
 Project Overview
 Course: LUBS5565M 
 Applied AI in Business Institution: Leeds University Business School 
 Author: Aakrati Pancholi 
-Date: February 2026
+Date: March 2026
 
 Objective: Predict whether weekly business sales will increase or decrease compared to the previous week using machine learning algorithms.
 Result: Achieved 64.23% accuracy, exceeding the 56% target by 8.23% and outperforming competitor predictions by 12.5%.
