@@ -1,7 +1,11 @@
 
 
 Project Overview
-Course: LUBS5565M Applied AI in Business Institution: Leeds University Business School Author: Aakrati Pancholi Date: February 2026
+Course: LUBS5565M 
+Applied AI in Business Institution: Leeds University Business School 
+Author: Aakrati Pancholi 
+Date: February 2026
+
 Objective: Predict whether weekly business sales will increase or decrease compared to the previous week using machine learning algorithms.
 Result: Achieved 64.23% accuracy, exceeding the 56% target by 8.23% and outperforming competitor predictions by 12.5%.
 
